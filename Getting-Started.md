@@ -15,14 +15,15 @@ The Blablablocks Tabs Block is a powerful yet simple block for creating horizont
 * Variations – Pre-structured blank sliders for flexibility.
 * Full Scratch Build – Create your own from zero.
 * Design Controls – Adjust spacing, colors, alignment, etc.
-* Icons – add icon to tabs.
+* Icons – add an icon to the tab.
 * Direction - create vertical or horizontal tabs
 
 ## Installation
+https://github.com/user-attachments/assets/c25fb964-2ab4-48b8-a405-e6a94451a594
 
-[TODO: video]
-
-1. Go to Plugins → Add New in your WordPress dashboard.
-2. Search for Blablablocks Tabs Block.
-3. Click Install Now and then Activate.
+1. Download the latest [release](https://github.com/lubusIN/blablablocks-tabs-block/releases) 
+2. Go to Plugins → Add New in your WordPress dashboard.
+2. Upload downloaded release `blablablocks-tabs-block.zip`.
+3. Click Install. 
+4. Click Activate.
 
