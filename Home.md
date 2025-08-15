@@ -1,3 +1,4 @@
+![Tabs Block](https://github.com/user-attachments/assets/c97e5a5e-2ea8-45c3-b311-9a27d5e8e79d)
 BlaBlaBlocks Tabs Block is a WordPress plugin built specifically for the Block Editor, allowing you to create responsive and accesible tabs effortlessly.
 
 ## Why BlaBlaBlocks Tabs?
