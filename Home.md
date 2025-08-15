@@ -3,12 +3,12 @@ BlaBlaBlocks Tabs Block is a WordPress plugin built specifically for the Block E
 
 ## Why BlaBlaBlocks Tabs?
 
-* Accessible - WCAG-compliant with ARIA roles, keyboard nav & screen-reader support.
-* Responsive - auto-adjusts tabs and layout for any screen size.
-* Ready-to-use Templates - ship with multiple prebuilt layouts you can insert and customise.
-* Editor Compatibility - fully integrated with the Block Editor’s UI and server-side rendering pipeline.
-* Zero Dependency - powered WordPress Interactivity API
-* BI Directional - support for horizontal and vertical tabs 
+* **Accessible** - WCAG-compliant with ARIA roles, keyboard nav & screen-reader support.
+* **Responsive** - auto-adjusts tabs and layout for any screen size.
+* **Ready-to-use Templates** - ship with multiple prebuilt layouts you can insert and customise.
+* **Editor Compatibility** - fully integrated with the Block Editor’s UI and server-side rendering pipeline.
+* **Zero Dependency** - powered WordPress Interactivity API
+* ****BI Directional**** - support for horizontal and vertical tabs 
 
 ## Open Source and Free
 
