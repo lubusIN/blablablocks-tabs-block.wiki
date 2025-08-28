@@ -19,6 +19,16 @@ The Blablablocks Tabs Block is a powerful yet simple block for creating horizont
 * Direction - create vertical or horizontal tabs
 
 ## Installation
+
+### Automatic
+
+https://github.com/user-attachments/assets/2e46ebda-7a4c-413f-96da-85d9bd2cf2d2
+
+1. Go to Plugins → Add New in your WordPress dashboard.
+2. Search for Blablablocks Tabs Block.
+3. Click Install Now and then Activate.
+
+### Manual
 https://github.com/user-attachments/assets/c25fb964-2ab4-48b8-a405-e6a94451a594
 
 1. Download the latest [release](https://github.com/lubusIN/blablablocks-tabs-block/releases) 
