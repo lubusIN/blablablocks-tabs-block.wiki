@@ -1,4 +1,11 @@
 ## Installation
+
+**Automatic**
+
+https://github.com/user-attachments/assets/2e46ebda-7a4c-413f-96da-85d9bd2cf2d2
+
+**Manual**
+
 https://github.com/user-attachments/assets/c25fb964-2ab4-48b8-a405-e6a94451a594
 
 ## Insert Block
