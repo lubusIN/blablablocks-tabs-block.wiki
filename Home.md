@@ -15,4 +15,4 @@ BlaBlaBlocks Tabs Block is a WordPress plugin built specifically for the Block E
 
 The BlaBlaBlocks Tabs Block is open source. Not only is it free to use, but you are also welcome to collaborate and contribute to its development.
 
-💬[Join Discussion](https://github.com/lubusIN/blablablocks-tabs-block/discussions) | 🗒️[Report Issues](https://github.com/lubusIN/blablablocks-tabs-block/issues)
+📦 [WordPress.org](https://wordpress.org/plugins/blablablocks-tabs-block/) | 💬[Join Discussion](https://github.com/lubusIN/blablablocks-tabs-block/discussions) | 🗒️[Report Issues](https://github.com/lubusIN/blablablocks-tabs-block/issues)
